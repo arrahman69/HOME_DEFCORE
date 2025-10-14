@@ -29,23 +29,25 @@ const WhyChooseUs = () => {
   ];
 
   return (
-    <section className="bg-gray-50 py-16 mt-20">
+    <section className="bg-gray-50 py-16 mt-20 ">
       <div className="max-w-7xl mx-auto px-6 lg:px-12 text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-          WHY CUSTOMERS CHOOSE <span className="text-cyan-600">HOME DECOR</span>
+          WHY CUSTOMERS CHOOSE <span className="text-teal-500">HOME DECOR</span>
         </h2>
         <p className="text-gray-600 max-w-2xl mx-auto mb-12">
-          At home Furniture, we don’t just sell furniture — we bring elegance, comfort, and 
-          durability into your home. Here’s why people trust us:
+          At home Furniture, we don’t just sell furniture — we bring elegance,
+          comfort, and durability into your home. Here’s why people trust us:
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {reasons.map((reason) => (
             <div
               key={reason.id}
-              className="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition"
+              className="bg-white  p-6 hover:shadow-lg overflow-hidden rounded-xl shadow-md transition-transform duration-500 hover:scale-105"
             >
-              <div className="flex justify-center mb-4 text-4xl">{reason.icon}</div>
+              <div className="flex justify-center mb-4 text-4xl">
+                {reason.icon}
+              </div>
               <h3 className="text-lg font-semibold text-gray-800 mb-2">
                 {reason.title}
               </h3>
