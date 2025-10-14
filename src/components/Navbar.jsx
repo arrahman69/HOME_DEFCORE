@@ -14,8 +14,8 @@ const Navbar = () => {
         to="/"
         className={({ isActive }) =>
           isActive
-            ? "bg-cyan-600 text-white font-semibold px-4 py-2 rounded-md shadow-md"
-            : "text-gray-700 font-work hover:text-cyan-600 hover:bg-cyan-50 px-4 py-2 rounded-md transition"
+            ? "bg-teal-600 text-white font-semibold px-4 py-2 rounded-md shadow-md"
+            : "text-gray-700 font-work hover:text-teal-600 hover:bg-teal-50 px-4 py-2 rounded-md transition"
         }
       >
         Home
@@ -25,7 +25,7 @@ const Navbar = () => {
         className={({ isActive }) =>
           isActive
             ? "bg-cyan-600 text-white font-semibold px-4 py-2 rounded-md shadow-md"
-            : "text-gray-700 font-work hover:text-cyan-600 hover:bg-cyan-50 px-4 py-2 rounded-md transition"
+            : "text-gray-700 font-work hover:text-teal-600 hover:bg-teal-50 px-4 py-2 rounded-md transition"
         }
       >
         Furniture
@@ -35,7 +35,7 @@ const Navbar = () => {
         className={({ isActive }) =>
           isActive
             ? "bg-cyan-600 text-white font-semibold px-4 py-2 rounded-md shadow-md"
-            : "text-gray-700 font-work hover:text-cyan-600 hover:bg-cyan-50 px-4 py-2 rounded-md transition"
+            : "text-gray-700 font-work hover:text-teal-600 hover:bg-teal-50 px-4 py-2 rounded-md transition"
         }
       >
         Wishlist
@@ -66,7 +66,7 @@ const Navbar = () => {
           <Link to="/cart" className="relative cursor-pointer">
             <span className="text-2xl ">🛒</span>
             {cart.length > 0 && (
-              <span className="absolute -top-2 -right-2 bg-red-500 text-white text-xs font-bold w-5 h-5 flex items-center justify-center rounded-full">
+              <span className="absolute -top-2 -right-2 bg-red-600 text-white text-xs font-bold w-5 h-5 flex items-center justify-center rounded-full">
                 {cart.length}
               </span>
             )}
