@@ -7,7 +7,7 @@ const testimonials = [
     role: "Happy Customer",
     message:
       "HomeDecorএই দামে এত ভালো সোফা আশা করিনি, সত্যিই ভ্যালু ফর মানি!",
-    image: "https://scontent.fzyl2-2.fna.fbcdn.net/v/t39.30808-6/494051111_1471710900902387_9134692044087367243_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGzSQLx6yfsoSkCZdOSz5puG6aUYilEkxobppRiKUSTGhocCZlJTKbVp7F1sn3hBtsWZHghsyWem_5O_GeDfy17&_nc_ohc=vE9vGzzUtfUQ7kNvwEN8Rto&_nc_oc=Adl80kGNWK2xjk-wMHpp9p1vWVLxAYvALSSX0poz-tZbLAy7CDXvGKz982swFID9Dnk&_nc_zt=23&_nc_ht=scontent.fzyl2-2.fna&_nc_gid=5YMeUknNvztIS1TFabG3VQ&oh=00_AfdTiuJxfv6mhw17aF7nwllfwl-u-6Ns3y5W8y_KjAiXpw&oe=68EB42C4",
+    image: "https://scontent.fdac5-1.fna.fbcdn.net/v/t39.30808-6/494051111_1471710900902387_9134692044087367243_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=8dtY1QQ4jRIQ7kNvwGrAc6B&_nc_oc=Adm_fzqY1Hvb6NMe42bLb-A7Q2B3cfvP4HAVfJiIKbjYumj4NfF5OSrXSuscU9Roz0g&_nc_zt=23&_nc_ht=scontent.fdac5-1.fna&_nc_gid=mWphqKyP5lFShHV4WNSIwg&oh=00_Afcw2i-3GU_Zz6PQf0nKNmmhn0_ncSEhp0m27AAM9pUNPQ&oe=68F47D44",
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const testimonials = [
     role: "Design Expert",
     message:
 "Interior projects-এর জন্য perfect choice — durability আর look দুটোই amazing!",
-    image: "https://scontent.fzyl2-2.fna.fbcdn.net/v/t39.30808-6/463900769_468003016288104_3461590177908047634_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeEfGok2sB_dZu2NYoGISOGHrhdq1QEFyjCuF2rVAQXKMG4tAOjQewptNeS4ffrhMbGjkFydZj3u65rOD3uBlico&_nc_ohc=TrjgwgU1FqEQ7kNvwHsbeKK&_nc_oc=AdnAfLiKosunrZbL0qchLQlRCCA5hXPqIc8uT22KtCPCCDLQuo5OqIFELzQBEmUXek0&_nc_zt=23&_nc_ht=scontent.fzyl2-2.fna&_nc_gid=81PoS96Ol73w8o4fvapNdA&oh=00_AffUbA2BEHCh4zp8pyE4G62NnX5nMga5GqxMj5pZAnSEjw&oe=68EB2CD9",
+    image: "https://scontent.fdac5-2.fna.fbcdn.net/v/t39.30808-6/463900769_468003016288104_3461590177908047634_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=KJwBFxKQ_iQQ7kNvwGQ3kcf&_nc_oc=Adn0qxKYayFEpkYKgY-XBJ8wwjQmQvJwd8G-k9TLY12XZVxwclJR6SwuNVDZ689Wo_A&_nc_zt=23&_nc_ht=scontent.fdac5-2.fna&_nc_gid=eIcnkRxnZx6fcgXu4D-LEA&oh=00_Aff6tK-k8Q71GPhHi297eQ-FAw3T_Zi9IOaGJalTRwGFHA&oe=68F46759",
   },
   {
     id: 3,
