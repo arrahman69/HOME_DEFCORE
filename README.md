@@ -6,7 +6,7 @@ A modern **frontend web application** built with **React.js**, **Vite**, **Tailw
 
 ## 🚀 Live Demo
 
-👉 [View Live Demo](https://home-decoration-furniture.vercel.app)
+👉 [View Live Demo](home-defcore-912z.vercel.app/)
 
 ---
 
